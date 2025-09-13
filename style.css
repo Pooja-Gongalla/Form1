@@ -1,0 +1,25 @@
+.formstyle
+{
+    border:1px solid black;
+    padding:20px;
+    background-color: grey;
+    width:200px;
+}
+.buttontyle
+{
+    border:2px solid red;
+    padding:30px;
+    background-color:yellow;
+    font-text:black;
+    width:400px;
+}
+.radiobutton
+{
+      border:1px solid black;
+}
+.subinp
+{
+   cursor:pointer;
+   
+   padding:5px 10px;
+}
